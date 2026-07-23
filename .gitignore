@@ -1,0 +1,25 @@
+# === Donnees & sorties : trop volumineuses, pas versionnables sur GitHub ===
+annotated/
+real_img/
+# project_version = 17 Go (datasets + checkpoints)
+project_version/
+
+# === Checkpoints modeles (>100 Mo => refuses par GitHub) — securite ===
+*.pth
+*.ckpt
+
+# === Datasets COCO (images) ===
+*.coco/
+
+# === Environnement Python & caches ===
+__pycache__/
+*.pyc
+*.pyo
+rfdetr_env/
+.venv/
+venv/
+
+# === Divers ===
+.DS_Store
+*.log
+result_annotated*.jpg
