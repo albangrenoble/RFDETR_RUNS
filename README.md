@@ -14,13 +14,13 @@ Scripts d'entraînement et d'inférence **RF-DETR** (détection de boîtes **et*
 git clone https://github.com/albangrenoble/RFDETR_RUNS.git
 cd RFDETR_RUNS
 
-python3 -m venv rfdetr_env          # crée l'environnement virtuel
-source rfdetr_env/bin/activate      # l'active (à refaire à chaque session)
-pip install -r requirements.txt     # installe rfdetr, supervision, pillow, pillow-heif
+python3 -m venv ~/envs/rfdetr        # crée l'environnement virtuel (dossier central ~/envs)
+source ~/envs/rfdetr/bin/activate    # l'active (à refaire à chaque session)
+pip install -r requirements.txt      # installe rfdetr, supervision, pillow, pillow-heif
 ```
 
 > `pip install` télécharge aussi PyTorch (dépendance de rfdetr), adapté à ta machine.
-> À chaque nouvelle session terminal : `source rfdetr_env/bin/activate`.
+> À chaque nouvelle session terminal : `source ~/envs/rfdetr/bin/activate`.
 
 ## ⚠️ Adapter les chemins
 
