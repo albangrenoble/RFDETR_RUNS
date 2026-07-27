@@ -18,6 +18,9 @@ from rfdetr import RFDETRSegLarge
 # Lancement (serveur, detache du terminal, survit a la deconnexion SSH) :
 #   nohup python3 train_seg_large.py > train_seg_large.log 2>&1 &
 #   tail -f train_seg_large.log
+# source ~/envs/rfdetr/bin/activate     # 1. activer le venv
+# python3 train_seg_large.py            # 2. lancer (PAS de "run")
+
 # ============================================================================
 
 model = RFDETRSegLarge()
